@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 1 November 2026
+Last updated: 13 November 2026
 
 This policy explains what information the game Emberdusk, formerly
 DuskEmber (the "Game")
@@ -30,8 +30,13 @@ This data never leaves your device through the Game. Android may include it
 in your device backup if you have backups turned on; that is handled by
 Google under your Google account settings.
 
+If you tap **Share** at the end of a run, the Game draws a picture of that
+run (your hero, how it ended, its time, level and kills) and opens your
+phone's share sheet with a link to the Game. You choose whether and where
+to share it; nothing is sent to us.
+
 If you tap **Report a problem** in Settings, the Game opens your email app
-with a draft to evgenyfrolenkov@gmail.com containing the Game's version,
+with a draft to hello@yovak.dev containing the Game's version,
 your phone's model and Android version, that error log and your recent
 runs. Nothing is sent
 unless you send the email yourself. We use it only to fix the problem and
@@ -123,4 +128,4 @@ We'll post any change to this policy in the Game and at its public address,
 with a new "Last updated" date.
 
 ## 10. Contact
-evgenyfrolenkov@gmail.com
+hello@yovak.dev

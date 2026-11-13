@@ -1,6 +1,6 @@
 # Terms of Service
 
-Last updated: 30 October 2026
+Last updated: 13 November 2026
 
 These terms are an agreement between you and Jevģēnijs Māris Frolenkovs
 ("we", "us") about the game Emberdusk, formerly DuskEmber (the "Game"). By installing or playing
@@ -84,4 +84,4 @@ European Union, you keep the protection of the mandatory laws of your
 country and may also bring a claim in your local courts.
 
 ## 14. Contact
-evgenyfrolenkov@gmail.com
+hello@yovak.dev
