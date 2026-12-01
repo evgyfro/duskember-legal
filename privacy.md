@@ -90,7 +90,8 @@ policy: https://sentry.io/privacy/
 stored in the European Union (Germany). They record how runs go: when a run
 starts and ends and how (hero, difficulty, time, level, kills, gold, which
 boss was up), the cards and chests you take, boss fights, achievements,
-the daily quests you finish, rewarded-ad rewards, how smoothly the Game runs (frame times each minute),
+the daily quests you finish, the pet you take along and the pets you
+find, rewarded-ad rewards, how smoothly the Game runs (frame times each minute),
 how long it takes to start, and your phone's model and Android version.
 They are tied to a random ID made on your device, not to you; deleting
 your save data makes a new one. PostHog is set not to store your IP
