@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 10 December 2026
+Last updated: 15 December 2026
 
 This policy explains what information the game Emberdusk, formerly
 DuskEmber (the "Game")
@@ -25,6 +25,12 @@ Nothing else uses the internet, and the Game plays offline.
 - A list of your last 50 runs (date, hero, difficulty, time, level, kills,
   gold, mastery, win or loss), so you can include it when you report a
   problem.
+
+If you allow notifications, the Game sets a **daily reminder** on your
+phone: the time of day you last played, kept by Android to show a note the
+next days. It is set and shown on your device only, never sent anywhere,
+and you can turn it off in Settings > Daily reminder or in Android's
+notification settings.
 
 This data never leaves your device through the Game. Android may include it
 in your device backup if you have backups turned on; that is handled by
