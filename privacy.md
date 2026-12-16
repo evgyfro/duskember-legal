@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 15 December 2026
+Last updated: 16 December 2026
 
 This policy explains what information the game Emberdusk, formerly
 DuskEmber (the "Game")
@@ -96,7 +96,7 @@ policy: https://sentry.io/privacy/
 stored in the European Union (Germany). They record how runs go: when a run
 starts and ends and how (hero, weapon, difficulty and its ranks, the run's score and the hero's Depth, time, level, kills, gold, which
 boss was up), the cards and chests you take, boss fights, achievements,
-the daily quests you finish, the winter gifts you open, the pet you take
+the daily quests you finish, the story chapters you claim, the winter gifts you open, the pet you take
 along and the pets you find, rewarded-ad rewards, how smoothly the Game runs (frame times each minute),
 how long it takes to start, and your phone's model and Android version.
 They are tied to a random ID made on your device, not to you; deleting
